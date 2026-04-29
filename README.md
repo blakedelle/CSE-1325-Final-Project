@@ -1,12 +1,30 @@
-# Object-oriented-programing-Final-project---Book-Store-GUI
-A GUI that can manage many books like adding, searching and deleting books :D
-To run this program, first you need to install javafx
+# Book Store GUI (Java Swing)
 
-Go to this website: https://gluonhq.com/products/javafx/
-Go down and dowload the sdk version that match your computer spec: I use macos so I choose macos with the type of SDK
+## Overview
 
-Then move the unzip the file and move it close to the GUI.java file
+A small Java desktop application to browse, search, and purchase books. The GUI uses Swing and reads the catalog from a plain text file.
 
-then run two commands in order and it will work:
-//Command that link library together: javac --module-path "javafx-sdk-26"/lib --add-modules javafx.controls GUI.java
-//Command run: java --module-path "javafx-sdk-26"/lib --add-modules javafx.controls GUI.java
+## Features
+
+- Search by title/author (ex. `John Smith`), exact price (ex. `10.00`, or price range (ex. `10.00-20.00`)
+
+- Add/remove items to a shopping cart
+
+- Checkout with a receipt dialog
+
+## Build and run (command line)
+
+1. Navigate to the project directory and run the GUI:
+`java -cp bin BookStoreGUI`
+
+2. Select which type of search to run from the dropdown menu
+
+3. Enter search term in the search text box and click the Search button
+
+4. Click on any item to select it and then click `Add to Cart` to add the selected item to the cart
+
+5. Click `View Cart` to view the cart in a new window
+
+6. In the cart window, click on any item to select it and then click `Remove from Cart` to remove the selected item from the cart
+
+7. Click `Checkout` to empty the cart
