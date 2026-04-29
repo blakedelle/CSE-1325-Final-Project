@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class BookStore implements Searchable{
+public class BookStore {
     private List<Book> books;
 
     public BookStore() {
